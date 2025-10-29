@@ -32,3 +32,18 @@
 //     { id: 4, name: 'Hank', department: 'IT' }
 // ]
 
+// Input:
+let arr = [
+    { id: 1, name: "John", department: "HR" },
+    { id: 2, name: "Alice", department: "IT" },
+    { id: 3, name: "Bob", department: "Finance" },
+    { id: 4, name: "Hank", department: "IT" },
+];
+
+let property = "department";
+let value = "HR";
+
+
+let filteredArr = arr.filter(item => item[property] === value);
+
+console.log(filteredArr);
