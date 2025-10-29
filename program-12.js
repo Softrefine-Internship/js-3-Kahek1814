@@ -14,3 +14,27 @@
 
 
 
+// Input
+let arr = [
+    "JavaScript",
+    "Python",
+    "Java",
+    "C++",
+    "Ruby",
+    "Swift",
+];
+
+
+function getLongesttring(array) {
+    let longest = "";
+
+    for (let str of array) {
+        if (str.length > longest.length) {
+            longest = str;
+        }
+    }
+
+    return longest;
+}
+
+console.log(getLongesttring(arr));
